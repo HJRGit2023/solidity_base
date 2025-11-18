@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "getResult",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"1_var/SolidityTest.sol": "SolidityTest"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"1_var/SolidityTest.sol": {
+			"keccak256": "0x73a36c6a55f86ffb6e6571864957419c7d0dfc386c685ef7f0b83f0e8dec47a2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1c6b1e2ef1ac362e0423ce1c434bcf04d33520892bbc8c1ea224551e47bf0071",
+				"dweb:/ipfs/Qma9PMxh2B5kzYDVdY97SDnSDJzobqn3cRbMjnVLz7n3qF"
+			]
+		}
+	},
+	"version": 1
+}

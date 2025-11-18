@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"hello/hello.sol": "HelloWeb3"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"hello/hello.sol": {
+			"keccak256": "0x63366e15b73bbf65e151ee8500eda906b74f836a1ed9d31c4037ace520f7b095",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://5ce5deba1a3020375287f505ffeecda339fa74ef4dc76afaa8b0022c969f5320",
+				"dweb:/ipfs/QmRF1b6pxDQeBZVUxufguMr4xcYv8y3EEu6ocxWnMEtfMZ"
+			]
+		}
+	},
+	"version": 1
+}

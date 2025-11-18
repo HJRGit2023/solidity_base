@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "externalFunction",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "publicFunction",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"2_function/VisibilityExample.sol": "VisibilityExample"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"2_function/VisibilityExample.sol": {
+			"keccak256": "0x10dbc19ba7eace146c694919c38133e45eee07371f69b8081a46198dcc835ada",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b4c80e6c03ed68a9a297c358f85c30b914fb012a6f277aba95319b9972473e79",
+				"dweb:/ipfs/QmWDHQebeVpLY4e1JaKfbaxYv2N78vFTSrgKeb4zSUtTKu"
+			]
+		}
+	},
+	"version": 1
+}
