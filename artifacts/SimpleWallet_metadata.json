@@ -6,6 +6,10 @@
 	"output": {
 		"abi": [
 			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			},
+			{
 				"inputs": [
 					{
 						"internalType": "address",
@@ -56,6 +60,10 @@
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
 			}
 		],
 		"devdoc": {
@@ -86,11 +94,11 @@
 	},
 	"sources": {
 		"moneytransfer/SimpleWallet.sol": {
-			"keccak256": "0xabeb9eb45056c190c1dcd35326ce956f4a48a70e70d58d2168b23994c1465ad0",
+			"keccak256": "0xd2c8e69c708a11ca5d0a28c6a0f665be88243c7e18e634f688480241d0d92c7a",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://3b3238de237806c96bb75f4cc557d12cf33f0914512a53e3de421a7658ca1c96",
-				"dweb:/ipfs/QmW6yJmuivVc5AKnyLv1TkruaCAuYHZn2tPRx2VsLARM1j"
+				"bzz-raw://f465269d0b67a56cf7660346f02b05764191058724c3a399467b1b5b4c67b7cb",
+				"dweb:/ipfs/QmSeKDix2CUispQtGXSxHy4a55ttiHHkZmQJ6TDRdeWxat"
 			]
 		}
 	},

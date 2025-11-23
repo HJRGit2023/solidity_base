@@ -4,7 +4,84 @@
 	},
 	"language": "Solidity",
 	"output": {
-		"abi": [],
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "recipient",
+						"type": "address"
+					}
+				],
+				"name": "destroyContract",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getAddress",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "isTerminated",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address payable",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "sayHi",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "terminate",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
 		"devdoc": {
 			"kind": "dev",
 			"methods": {},
@@ -18,7 +95,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"hello/hello.sol": "Hello"
+			"4_contractType/Hello.sol": "Hello"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -32,12 +109,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"hello/hello.sol": {
-			"keccak256": "0x277172a651690c49e53a66c0543828d20ac294a4d6c1ab0ff26ef716ef9809aa",
+		"4_contractType/Hello.sol": {
+			"keccak256": "0x45bcae39d1a7a8b5b256394b5271bc0e55d590d0481488c07e6f0b4aa2dfc401",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://540a39d205314acc04c249cdc8cad8d692ecde556c24f279ec991e5db8bac2fa",
-				"dweb:/ipfs/QmU6JSfmvhL6rXvtunikRN8LjmPCgxHrKiBfwkT1SLk4GP"
+				"bzz-raw://28a5ee72030f19e685ea350be1559eaa1ddd8c903ef695670c19fd59020c2bf3",
+				"dweb:/ipfs/QmecD7ktEtZDmkwMZc9a4qaQ3nZb9RYLT19YQw8G4LBAEF"
 			]
 		}
 	},

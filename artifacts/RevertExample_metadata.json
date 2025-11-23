@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_value",
+						"type": "uint256"
+					}
+				],
+				"name": "checkValue",
+				"outputs": [],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"11_contractError/RevertExample.sol": "RevertExample"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"11_contractError/RevertExample.sol": {
+			"keccak256": "0xe19b51f43c6eb30ae0c8252b612b677b715c18a6d4df5d70df1f21649a43d36c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7df295c8ab03d84f0682544846aefdeff5c95359587883a81fb556ce5708b20f",
+				"dweb:/ipfs/QmULxTyLGVHzH54bAW9CkHnLQb5Wewznq2oaDfcAmT6D55"
+			]
+		}
+	},
+	"version": 1
+}

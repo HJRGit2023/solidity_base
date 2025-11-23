@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "foo",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"inherit/MulInheritOverrideBase.sol": "Base2"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"inherit/MulInheritOverrideBase.sol": {
+			"keccak256": "0x4cbec2a077957f368a0e58783fea494dfe47581b6f433257a646f15baef7b311",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f8c94947e5dd54fcff10c35d8e5cb9a7907a4987d37b7194e5b0f5b3bd58098d",
+				"dweb:/ipfs/QmaKGKLigdKrpbnmFXmG9JBGFjTGDax3EJbRu2gpH6j6CT"
+			]
+		}
+	},
+	"version": 1
+}

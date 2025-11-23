@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "y",
+						"type": "uint256"
+					}
+				],
+				"name": "area",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"inherit/Shape.sol": "Square"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"inherit/Shape.sol": {
+			"keccak256": "0x94e0ebd18910f76626d4c1eef6bced4b0c621c4cfbabeadc0a3a0a5961da363a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b56e0ac8ab0d818f3bc3cfa85a231f3245b34962574fa80eeaf02834dff50a17",
+				"dweb:/ipfs/QmWD1adMMLrYjiSaN87dZRHL5rbWFEHXohtDmoccJUoE6U"
+			]
+		}
+	},
+	"version": 1
+}

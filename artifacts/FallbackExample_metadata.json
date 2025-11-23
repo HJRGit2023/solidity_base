@@ -1,0 +1,69 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "sender",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "FallbackCalled",
+				"type": "event"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"5_contractStruct/FallbackExample.sol": "FallbackExample"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"5_contractStruct/FallbackExample.sol": {
+			"keccak256": "0x1130d2fc92f449b4f2e7ebb80f77bc6d7ecac87c7e9a6a2fb0bac42d82250ffb",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://325d98a171a3b7402f2622d025bc6021cd895fc6f161177d6a636146c36abf76",
+				"dweb:/ipfs/QmTqAjrYCzbuqDDGMvqUcPFyGu3KPK9CA3cHogbS15Y7sk"
+			]
+		}
+	},
+	"version": 1
+}

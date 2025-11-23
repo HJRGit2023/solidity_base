@@ -1,0 +1,69 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "work",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"inherit/Person.sol": "Employee"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"inherit/Person.sol": {
+			"keccak256": "0xdc55eec0767e94c0e27b2584e5442b6c333c0d847d8c75747a0a83a68bc74e9d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://76d98d7d02b21cfd1b25c5a680f45d72598c04b5dd1ae80b44575f347bb05eac",
+				"dweb:/ipfs/QmQ97eMLPizFABidNjysnLXec19eXsKTQeA7zirCZezSXL"
+			]
+		}
+	},
+	"version": 1
+}

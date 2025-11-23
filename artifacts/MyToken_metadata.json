@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_to",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "transfer",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"2_2_interface/MyToken.sol": "MyToken"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"2_2_interface/MyToken.sol": {
+			"keccak256": "0x45d4e38704e433572dd6ca8e48aabd71ea5417fb38d94a822689e900e0319685",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://12598257a9029b342f9bbc40bd27589cd378ea9e6eb68ad39640e5f57d1d5cda",
+				"dweb:/ipfs/QmWDAdFseCrGK1DtVY4sr3WLL2tY2ZSB12J9Xbgrm9YR4K"
+			]
+		}
+	},
+	"version": 1
+}

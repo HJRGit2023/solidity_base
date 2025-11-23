@@ -1,0 +1,2296 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"sepolia:11155111": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {
+				"@_73": {
+					"entryPoint": null,
+					"id": 73,
+					"parameterSlots": 1,
+					"returnSlots": 0
+				},
+				"abi_decode_t_contract$_MyToken_$9_fromMemory": {
+					"entryPoint": 198,
+					"id": null,
+					"parameterSlots": 2,
+					"returnSlots": 1
+				},
+				"abi_decode_tuple_t_contract$_MyToken_$9_fromMemory": {
+					"entryPoint": 218,
+					"id": null,
+					"parameterSlots": 2,
+					"returnSlots": 1
+				},
+				"allocate_unbounded": {
+					"entryPoint": null,
+					"id": null,
+					"parameterSlots": 0,
+					"returnSlots": 1
+				},
+				"cleanup_t_address": {
+					"entryPoint": 142,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"cleanup_t_contract$_MyToken_$9": {
+					"entryPoint": 159,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"cleanup_t_uint160": {
+					"entryPoint": 111,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"revert_error_c1322bf8034eace5e0b5c7295db60986aa89aae5e0ea0873e4689e076861a5db": {
+					"entryPoint": null,
+					"id": null,
+					"parameterSlots": 0,
+					"returnSlots": 0
+				},
+				"revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b": {
+					"entryPoint": 107,
+					"id": null,
+					"parameterSlots": 0,
+					"returnSlots": 0
+				},
+				"validator_revert_t_contract$_MyToken_$9": {
+					"entryPoint": 176,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 0
+				}
+			},
+			"generatedSources": [
+				{
+					"ast": {
+						"nativeSrc": "0:1392:1",
+						"nodeType": "YulBlock",
+						"src": "0:1392:1",
+						"statements": [
+							{
+								"body": {
+									"nativeSrc": "47:35:1",
+									"nodeType": "YulBlock",
+									"src": "47:35:1",
+									"statements": [
+										{
+											"nativeSrc": "57:19:1",
+											"nodeType": "YulAssignment",
+											"src": "57:19:1",
+											"value": {
+												"arguments": [
+													{
+														"kind": "number",
+														"nativeSrc": "73:2:1",
+														"nodeType": "YulLiteral",
+														"src": "73:2:1",
+														"type": "",
+														"value": "64"
+													}
+												],
+												"functionName": {
+													"name": "mload",
+													"nativeSrc": "67:5:1",
+													"nodeType": "YulIdentifier",
+													"src": "67:5:1"
+												},
+												"nativeSrc": "67:9:1",
+												"nodeType": "YulFunctionCall",
+												"src": "67:9:1"
+											},
+											"variableNames": [
+												{
+													"name": "memPtr",
+													"nativeSrc": "57:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "57:6:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "allocate_unbounded",
+								"nativeSrc": "7:75:1",
+								"nodeType": "YulFunctionDefinition",
+								"returnVariables": [
+									{
+										"name": "memPtr",
+										"nativeSrc": "40:6:1",
+										"nodeType": "YulTypedName",
+										"src": "40:6:1",
+										"type": ""
+									}
+								],
+								"src": "7:75:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "177:28:1",
+									"nodeType": "YulBlock",
+									"src": "177:28:1",
+									"statements": [
+										{
+											"expression": {
+												"arguments": [
+													{
+														"kind": "number",
+														"nativeSrc": "194:1:1",
+														"nodeType": "YulLiteral",
+														"src": "194:1:1",
+														"type": "",
+														"value": "0"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "197:1:1",
+														"nodeType": "YulLiteral",
+														"src": "197:1:1",
+														"type": "",
+														"value": "0"
+													}
+												],
+												"functionName": {
+													"name": "revert",
+													"nativeSrc": "187:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "187:6:1"
+												},
+												"nativeSrc": "187:12:1",
+												"nodeType": "YulFunctionCall",
+												"src": "187:12:1"
+											},
+											"nativeSrc": "187:12:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "187:12:1"
+										}
+									]
+								},
+								"name": "revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b",
+								"nativeSrc": "88:117:1",
+								"nodeType": "YulFunctionDefinition",
+								"src": "88:117:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "300:28:1",
+									"nodeType": "YulBlock",
+									"src": "300:28:1",
+									"statements": [
+										{
+											"expression": {
+												"arguments": [
+													{
+														"kind": "number",
+														"nativeSrc": "317:1:1",
+														"nodeType": "YulLiteral",
+														"src": "317:1:1",
+														"type": "",
+														"value": "0"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "320:1:1",
+														"nodeType": "YulLiteral",
+														"src": "320:1:1",
+														"type": "",
+														"value": "0"
+													}
+												],
+												"functionName": {
+													"name": "revert",
+													"nativeSrc": "310:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "310:6:1"
+												},
+												"nativeSrc": "310:12:1",
+												"nodeType": "YulFunctionCall",
+												"src": "310:12:1"
+											},
+											"nativeSrc": "310:12:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "310:12:1"
+										}
+									]
+								},
+								"name": "revert_error_c1322bf8034eace5e0b5c7295db60986aa89aae5e0ea0873e4689e076861a5db",
+								"nativeSrc": "211:117:1",
+								"nodeType": "YulFunctionDefinition",
+								"src": "211:117:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "379:81:1",
+									"nodeType": "YulBlock",
+									"src": "379:81:1",
+									"statements": [
+										{
+											"nativeSrc": "389:65:1",
+											"nodeType": "YulAssignment",
+											"src": "389:65:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "404:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "404:5:1"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "411:42:1",
+														"nodeType": "YulLiteral",
+														"src": "411:42:1",
+														"type": "",
+														"value": "0xffffffffffffffffffffffffffffffffffffffff"
+													}
+												],
+												"functionName": {
+													"name": "and",
+													"nativeSrc": "400:3:1",
+													"nodeType": "YulIdentifier",
+													"src": "400:3:1"
+												},
+												"nativeSrc": "400:54:1",
+												"nodeType": "YulFunctionCall",
+												"src": "400:54:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "389:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "389:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_uint160",
+								"nativeSrc": "334:126:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "361:5:1",
+										"nodeType": "YulTypedName",
+										"src": "361:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "371:7:1",
+										"nodeType": "YulTypedName",
+										"src": "371:7:1",
+										"type": ""
+									}
+								],
+								"src": "334:126:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "511:51:1",
+									"nodeType": "YulBlock",
+									"src": "511:51:1",
+									"statements": [
+										{
+											"nativeSrc": "521:35:1",
+											"nodeType": "YulAssignment",
+											"src": "521:35:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "550:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "550:5:1"
+													}
+												],
+												"functionName": {
+													"name": "cleanup_t_uint160",
+													"nativeSrc": "532:17:1",
+													"nodeType": "YulIdentifier",
+													"src": "532:17:1"
+												},
+												"nativeSrc": "532:24:1",
+												"nodeType": "YulFunctionCall",
+												"src": "532:24:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "521:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "521:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_address",
+								"nativeSrc": "466:96:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "493:5:1",
+										"nodeType": "YulTypedName",
+										"src": "493:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "503:7:1",
+										"nodeType": "YulTypedName",
+										"src": "503:7:1",
+										"type": ""
+									}
+								],
+								"src": "466:96:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "626:51:1",
+									"nodeType": "YulBlock",
+									"src": "626:51:1",
+									"statements": [
+										{
+											"nativeSrc": "636:35:1",
+											"nodeType": "YulAssignment",
+											"src": "636:35:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "665:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "665:5:1"
+													}
+												],
+												"functionName": {
+													"name": "cleanup_t_address",
+													"nativeSrc": "647:17:1",
+													"nodeType": "YulIdentifier",
+													"src": "647:17:1"
+												},
+												"nativeSrc": "647:24:1",
+												"nodeType": "YulFunctionCall",
+												"src": "647:24:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "636:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "636:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_contract$_MyToken_$9",
+								"nativeSrc": "568:109:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "608:5:1",
+										"nodeType": "YulTypedName",
+										"src": "608:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "618:7:1",
+										"nodeType": "YulTypedName",
+										"src": "618:7:1",
+										"type": ""
+									}
+								],
+								"src": "568:109:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "739:92:1",
+									"nodeType": "YulBlock",
+									"src": "739:92:1",
+									"statements": [
+										{
+											"body": {
+												"nativeSrc": "809:16:1",
+												"nodeType": "YulBlock",
+												"src": "809:16:1",
+												"statements": [
+													{
+														"expression": {
+															"arguments": [
+																{
+																	"kind": "number",
+																	"nativeSrc": "818:1:1",
+																	"nodeType": "YulLiteral",
+																	"src": "818:1:1",
+																	"type": "",
+																	"value": "0"
+																},
+																{
+																	"kind": "number",
+																	"nativeSrc": "821:1:1",
+																	"nodeType": "YulLiteral",
+																	"src": "821:1:1",
+																	"type": "",
+																	"value": "0"
+																}
+															],
+															"functionName": {
+																"name": "revert",
+																"nativeSrc": "811:6:1",
+																"nodeType": "YulIdentifier",
+																"src": "811:6:1"
+															},
+															"nativeSrc": "811:12:1",
+															"nodeType": "YulFunctionCall",
+															"src": "811:12:1"
+														},
+														"nativeSrc": "811:12:1",
+														"nodeType": "YulExpressionStatement",
+														"src": "811:12:1"
+													}
+												]
+											},
+											"condition": {
+												"arguments": [
+													{
+														"arguments": [
+															{
+																"name": "value",
+																"nativeSrc": "762:5:1",
+																"nodeType": "YulIdentifier",
+																"src": "762:5:1"
+															},
+															{
+																"arguments": [
+																	{
+																		"name": "value",
+																		"nativeSrc": "800:5:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "800:5:1"
+																	}
+																],
+																"functionName": {
+																	"name": "cleanup_t_contract$_MyToken_$9",
+																	"nativeSrc": "769:30:1",
+																	"nodeType": "YulIdentifier",
+																	"src": "769:30:1"
+																},
+																"nativeSrc": "769:37:1",
+																"nodeType": "YulFunctionCall",
+																"src": "769:37:1"
+															}
+														],
+														"functionName": {
+															"name": "eq",
+															"nativeSrc": "759:2:1",
+															"nodeType": "YulIdentifier",
+															"src": "759:2:1"
+														},
+														"nativeSrc": "759:48:1",
+														"nodeType": "YulFunctionCall",
+														"src": "759:48:1"
+													}
+												],
+												"functionName": {
+													"name": "iszero",
+													"nativeSrc": "752:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "752:6:1"
+												},
+												"nativeSrc": "752:56:1",
+												"nodeType": "YulFunctionCall",
+												"src": "752:56:1"
+											},
+											"nativeSrc": "749:76:1",
+											"nodeType": "YulIf",
+											"src": "749:76:1"
+										}
+									]
+								},
+								"name": "validator_revert_t_contract$_MyToken_$9",
+								"nativeSrc": "683:148:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "732:5:1",
+										"nodeType": "YulTypedName",
+										"src": "732:5:1",
+										"type": ""
+									}
+								],
+								"src": "683:148:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "913:93:1",
+									"nodeType": "YulBlock",
+									"src": "913:93:1",
+									"statements": [
+										{
+											"nativeSrc": "923:22:1",
+											"nodeType": "YulAssignment",
+											"src": "923:22:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "offset",
+														"nativeSrc": "938:6:1",
+														"nodeType": "YulIdentifier",
+														"src": "938:6:1"
+													}
+												],
+												"functionName": {
+													"name": "mload",
+													"nativeSrc": "932:5:1",
+													"nodeType": "YulIdentifier",
+													"src": "932:5:1"
+												},
+												"nativeSrc": "932:13:1",
+												"nodeType": "YulFunctionCall",
+												"src": "932:13:1"
+											},
+											"variableNames": [
+												{
+													"name": "value",
+													"nativeSrc": "923:5:1",
+													"nodeType": "YulIdentifier",
+													"src": "923:5:1"
+												}
+											]
+										},
+										{
+											"expression": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "994:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "994:5:1"
+													}
+												],
+												"functionName": {
+													"name": "validator_revert_t_contract$_MyToken_$9",
+													"nativeSrc": "954:39:1",
+													"nodeType": "YulIdentifier",
+													"src": "954:39:1"
+												},
+												"nativeSrc": "954:46:1",
+												"nodeType": "YulFunctionCall",
+												"src": "954:46:1"
+											},
+											"nativeSrc": "954:46:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "954:46:1"
+										}
+									]
+								},
+								"name": "abi_decode_t_contract$_MyToken_$9_fromMemory",
+								"nativeSrc": "837:169:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "offset",
+										"nativeSrc": "891:6:1",
+										"nodeType": "YulTypedName",
+										"src": "891:6:1",
+										"type": ""
+									},
+									{
+										"name": "end",
+										"nativeSrc": "899:3:1",
+										"nodeType": "YulTypedName",
+										"src": "899:3:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "value",
+										"nativeSrc": "907:5:1",
+										"nodeType": "YulTypedName",
+										"src": "907:5:1",
+										"type": ""
+									}
+								],
+								"src": "837:169:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1102:287:1",
+									"nodeType": "YulBlock",
+									"src": "1102:287:1",
+									"statements": [
+										{
+											"body": {
+												"nativeSrc": "1148:83:1",
+												"nodeType": "YulBlock",
+												"src": "1148:83:1",
+												"statements": [
+													{
+														"expression": {
+															"arguments": [],
+															"functionName": {
+																"name": "revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b",
+																"nativeSrc": "1150:77:1",
+																"nodeType": "YulIdentifier",
+																"src": "1150:77:1"
+															},
+															"nativeSrc": "1150:79:1",
+															"nodeType": "YulFunctionCall",
+															"src": "1150:79:1"
+														},
+														"nativeSrc": "1150:79:1",
+														"nodeType": "YulExpressionStatement",
+														"src": "1150:79:1"
+													}
+												]
+											},
+											"condition": {
+												"arguments": [
+													{
+														"arguments": [
+															{
+																"name": "dataEnd",
+																"nativeSrc": "1123:7:1",
+																"nodeType": "YulIdentifier",
+																"src": "1123:7:1"
+															},
+															{
+																"name": "headStart",
+																"nativeSrc": "1132:9:1",
+																"nodeType": "YulIdentifier",
+																"src": "1132:9:1"
+															}
+														],
+														"functionName": {
+															"name": "sub",
+															"nativeSrc": "1119:3:1",
+															"nodeType": "YulIdentifier",
+															"src": "1119:3:1"
+														},
+														"nativeSrc": "1119:23:1",
+														"nodeType": "YulFunctionCall",
+														"src": "1119:23:1"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "1144:2:1",
+														"nodeType": "YulLiteral",
+														"src": "1144:2:1",
+														"type": "",
+														"value": "32"
+													}
+												],
+												"functionName": {
+													"name": "slt",
+													"nativeSrc": "1115:3:1",
+													"nodeType": "YulIdentifier",
+													"src": "1115:3:1"
+												},
+												"nativeSrc": "1115:32:1",
+												"nodeType": "YulFunctionCall",
+												"src": "1115:32:1"
+											},
+											"nativeSrc": "1112:119:1",
+											"nodeType": "YulIf",
+											"src": "1112:119:1"
+										},
+										{
+											"nativeSrc": "1241:141:1",
+											"nodeType": "YulBlock",
+											"src": "1241:141:1",
+											"statements": [
+												{
+													"nativeSrc": "1256:15:1",
+													"nodeType": "YulVariableDeclaration",
+													"src": "1256:15:1",
+													"value": {
+														"kind": "number",
+														"nativeSrc": "1270:1:1",
+														"nodeType": "YulLiteral",
+														"src": "1270:1:1",
+														"type": "",
+														"value": "0"
+													},
+													"variables": [
+														{
+															"name": "offset",
+															"nativeSrc": "1260:6:1",
+															"nodeType": "YulTypedName",
+															"src": "1260:6:1",
+															"type": ""
+														}
+													]
+												},
+												{
+													"nativeSrc": "1285:87:1",
+													"nodeType": "YulAssignment",
+													"src": "1285:87:1",
+													"value": {
+														"arguments": [
+															{
+																"arguments": [
+																	{
+																		"name": "headStart",
+																		"nativeSrc": "1344:9:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "1344:9:1"
+																	},
+																	{
+																		"name": "offset",
+																		"nativeSrc": "1355:6:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "1355:6:1"
+																	}
+																],
+																"functionName": {
+																	"name": "add",
+																	"nativeSrc": "1340:3:1",
+																	"nodeType": "YulIdentifier",
+																	"src": "1340:3:1"
+																},
+																"nativeSrc": "1340:22:1",
+																"nodeType": "YulFunctionCall",
+																"src": "1340:22:1"
+															},
+															{
+																"name": "dataEnd",
+																"nativeSrc": "1364:7:1",
+																"nodeType": "YulIdentifier",
+																"src": "1364:7:1"
+															}
+														],
+														"functionName": {
+															"name": "abi_decode_t_contract$_MyToken_$9_fromMemory",
+															"nativeSrc": "1295:44:1",
+															"nodeType": "YulIdentifier",
+															"src": "1295:44:1"
+														},
+														"nativeSrc": "1295:77:1",
+														"nodeType": "YulFunctionCall",
+														"src": "1295:77:1"
+													},
+													"variableNames": [
+														{
+															"name": "value0",
+															"nativeSrc": "1285:6:1",
+															"nodeType": "YulIdentifier",
+															"src": "1285:6:1"
+														}
+													]
+												}
+											]
+										}
+									]
+								},
+								"name": "abi_decode_tuple_t_contract$_MyToken_$9_fromMemory",
+								"nativeSrc": "1012:377:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "headStart",
+										"nativeSrc": "1072:9:1",
+										"nodeType": "YulTypedName",
+										"src": "1072:9:1",
+										"type": ""
+									},
+									{
+										"name": "dataEnd",
+										"nativeSrc": "1083:7:1",
+										"nodeType": "YulTypedName",
+										"src": "1083:7:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "value0",
+										"nativeSrc": "1095:6:1",
+										"nodeType": "YulTypedName",
+										"src": "1095:6:1",
+										"type": ""
+									}
+								],
+								"src": "1012:377:1"
+							}
+						]
+					},
+					"contents": "{\n\n    function allocate_unbounded() -> memPtr {\n        memPtr := mload(64)\n    }\n\n    function revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b() {\n        revert(0, 0)\n    }\n\n    function revert_error_c1322bf8034eace5e0b5c7295db60986aa89aae5e0ea0873e4689e076861a5db() {\n        revert(0, 0)\n    }\n\n    function cleanup_t_uint160(value) -> cleaned {\n        cleaned := and(value, 0xffffffffffffffffffffffffffffffffffffffff)\n    }\n\n    function cleanup_t_address(value) -> cleaned {\n        cleaned := cleanup_t_uint160(value)\n    }\n\n    function cleanup_t_contract$_MyToken_$9(value) -> cleaned {\n        cleaned := cleanup_t_address(value)\n    }\n\n    function validator_revert_t_contract$_MyToken_$9(value) {\n        if iszero(eq(value, cleanup_t_contract$_MyToken_$9(value))) { revert(0, 0) }\n    }\n\n    function abi_decode_t_contract$_MyToken_$9_fromMemory(offset, end) -> value {\n        value := mload(offset)\n        validator_revert_t_contract$_MyToken_$9(value)\n    }\n\n    function abi_decode_tuple_t_contract$_MyToken_$9_fromMemory(headStart, dataEnd) -> value0 {\n        if slt(sub(dataEnd, headStart), 32) { revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b() }\n\n        {\n\n            let offset := 0\n\n            value0 := abi_decode_t_contract$_MyToken_$9_fromMemory(add(headStart, offset), dataEnd)\n        }\n\n    }\n\n}\n",
+					"id": 1,
+					"language": "Yul",
+					"name": "#utility.yul"
+				}
+			],
+			"linkReferences": {},
+			"object": "60a060405234801561000f575f5ffd5b50604051610325380380610325833981810160405281019061003191906100da565b8073ffffffffffffffffffffffffffffffffffffffff1660808173ffffffffffffffffffffffffffffffffffffffff168152505050610105565b5f5ffd5b5f73ffffffffffffffffffffffffffffffffffffffff82169050919050565b5f6100988261006f565b9050919050565b5f6100a98261008e565b9050919050565b6100b98161009f565b81146100c3575f5ffd5b50565b5f815190506100d4816100b0565b92915050565b5f602082840312156100ef576100ee61006b565b5b5f6100fc848285016100c6565b91505092915050565b60805161020961011c5f395f603f01526102095ff3fe60806040526004361061001d575f3560e01c8063b62b991314610021575b5f5ffd5b61003b60048036038101906100369190610127565b61003d565b005b7f000000000000000000000000000000000000000000000000000000000000000073ffffffffffffffffffffffffffffffffffffffff1663a9059cbb8260646040518363ffffffff1660e01b81526004016100999291906101ac565b5f604051808303815f87803b1580156100b0575f5ffd5b505af11580156100c2573d5f5f3e3d5ffd5b5050505050565b5f5ffd5b5f73ffffffffffffffffffffffffffffffffffffffff82169050919050565b5f6100f6826100cd565b9050919050565b610106816100ec565b8114610110575f5ffd5b50565b5f81359050610121816100fd565b92915050565b5f6020828403121561013c5761013b6100c9565b5b5f61014984828501610113565b91505092915050565b61015b816100ec565b82525050565b5f819050919050565b5f819050919050565b5f819050919050565b5f61019661019161018c84610161565b610173565b61016a565b9050919050565b6101a68161017c565b82525050565b5f6040820190506101bf5f830185610152565b6101cc602083018461019d565b939250505056fea2646970667358221220e909bdd23f60cccc0d7646eab8fa1c4cf3e06b45966ddb29683a4a32e51869d264736f6c634300081e0033",
+			"opcodes": "PUSH1 0xA0 PUSH1 0x40 MSTORE CALLVALUE DUP1 ISZERO PUSH2 0xF JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP PUSH1 0x40 MLOAD PUSH2 0x325 CODESIZE SUB DUP1 PUSH2 0x325 DUP4 CODECOPY DUP2 DUP2 ADD PUSH1 0x40 MSTORE DUP2 ADD SWAP1 PUSH2 0x31 SWAP2 SWAP1 PUSH2 0xDA JUMP JUMPDEST DUP1 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF AND PUSH1 0x80 DUP2 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF AND DUP2 MSTORE POP POP POP PUSH2 0x105 JUMP JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH0 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF DUP3 AND SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 PUSH2 0x98 DUP3 PUSH2 0x6F JUMP JUMPDEST SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 PUSH2 0xA9 DUP3 PUSH2 0x8E JUMP JUMPDEST SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH2 0xB9 DUP2 PUSH2 0x9F JUMP JUMPDEST DUP2 EQ PUSH2 0xC3 JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP JUMP JUMPDEST PUSH0 DUP2 MLOAD SWAP1 POP PUSH2 0xD4 DUP2 PUSH2 0xB0 JUMP JUMPDEST SWAP3 SWAP2 POP POP JUMP JUMPDEST PUSH0 PUSH1 0x20 DUP3 DUP5 SUB SLT ISZERO PUSH2 0xEF JUMPI PUSH2 0xEE PUSH2 0x6B JUMP JUMPDEST JUMPDEST PUSH0 PUSH2 0xFC DUP5 DUP3 DUP6 ADD PUSH2 0xC6 JUMP JUMPDEST SWAP2 POP POP SWAP3 SWAP2 POP POP JUMP JUMPDEST PUSH1 0x80 MLOAD PUSH2 0x209 PUSH2 0x11C PUSH0 CODECOPY PUSH0 PUSH1 0x3F ADD MSTORE PUSH2 0x209 PUSH0 RETURN INVALID PUSH1 0x80 PUSH1 0x40 MSTORE PUSH1 0x4 CALLDATASIZE LT PUSH2 0x1D JUMPI PUSH0 CALLDATALOAD PUSH1 0xE0 SHR DUP1 PUSH4 0xB62B9913 EQ PUSH2 0x21 JUMPI JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH2 0x3B PUSH1 0x4 DUP1 CALLDATASIZE SUB DUP2 ADD SWAP1 PUSH2 0x36 SWAP2 SWAP1 PUSH2 0x127 JUMP JUMPDEST PUSH2 0x3D JUMP JUMPDEST STOP JUMPDEST PUSH32 0x0 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF AND PUSH4 0xA9059CBB DUP3 PUSH1 0x64 PUSH1 0x40 MLOAD DUP4 PUSH4 0xFFFFFFFF AND PUSH1 0xE0 SHL DUP2 MSTORE PUSH1 0x4 ADD PUSH2 0x99 SWAP3 SWAP2 SWAP1 PUSH2 0x1AC JUMP JUMPDEST PUSH0 PUSH1 0x40 MLOAD DUP1 DUP4 SUB DUP2 PUSH0 DUP8 DUP1 EXTCODESIZE ISZERO DUP1 ISZERO PUSH2 0xB0 JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP GAS CALL ISZERO DUP1 ISZERO PUSH2 0xC2 JUMPI RETURNDATASIZE PUSH0 PUSH0 RETURNDATACOPY RETURNDATASIZE PUSH0 REVERT JUMPDEST POP POP POP POP POP JUMP JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH0 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF DUP3 AND SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 PUSH2 0xF6 DUP3 PUSH2 0xCD JUMP JUMPDEST SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH2 0x106 DUP2 PUSH2 0xEC JUMP JUMPDEST DUP2 EQ PUSH2 0x110 JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP JUMP JUMPDEST PUSH0 DUP2 CALLDATALOAD SWAP1 POP PUSH2 0x121 DUP2 PUSH2 0xFD JUMP JUMPDEST SWAP3 SWAP2 POP POP JUMP JUMPDEST PUSH0 PUSH1 0x20 DUP3 DUP5 SUB SLT ISZERO PUSH2 0x13C JUMPI PUSH2 0x13B PUSH2 0xC9 JUMP JUMPDEST JUMPDEST PUSH0 PUSH2 0x149 DUP5 DUP3 DUP6 ADD PUSH2 0x113 JUMP JUMPDEST SWAP2 POP POP SWAP3 SWAP2 POP POP JUMP JUMPDEST PUSH2 0x15B DUP2 PUSH2 0xEC JUMP JUMPDEST DUP3 MSTORE POP POP JUMP JUMPDEST PUSH0 DUP2 SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 DUP2 SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 DUP2 SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 PUSH2 0x196 PUSH2 0x191 PUSH2 0x18C DUP5 PUSH2 0x161 JUMP JUMPDEST PUSH2 0x173 JUMP JUMPDEST PUSH2 0x16A JUMP JUMPDEST SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH2 0x1A6 DUP2 PUSH2 0x17C JUMP JUMPDEST DUP3 MSTORE POP POP JUMP JUMPDEST PUSH0 PUSH1 0x40 DUP3 ADD SWAP1 POP PUSH2 0x1BF PUSH0 DUP4 ADD DUP6 PUSH2 0x152 JUMP JUMPDEST PUSH2 0x1CC PUSH1 0x20 DUP4 ADD DUP5 PUSH2 0x19D JUMP JUMPDEST SWAP4 SWAP3 POP POP POP JUMP INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 0xE9 MULMOD 0xBD 0xD2 EXTCODEHASH PUSH1 0xCC 0xCC 0xD PUSH23 0x46EAB8FA1C4CF3E06B45966DDB29683A4A32E51869D264 PUSH20 0x6F6C634300081E00330000000000000000000000 ",
+			"sourceMap": "581:622:0:-:0;;;854:66;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;904:8;896:16;;;;;;;;;;854:66;581:622;;88:117:1;197:1;194;187:12;334:126;371:7;411:42;404:5;400:54;389:65;;334:126;;;:::o;466:96::-;503:7;532:24;550:5;532:24;:::i;:::-;521:35;;466:96;;;:::o;568:109::-;618:7;647:24;665:5;647:24;:::i;:::-;636:35;;568:109;;;:::o;683:148::-;769:37;800:5;769:37;:::i;:::-;762:5;759:48;749:76;;821:1;818;811:12;749:76;683:148;:::o;837:169::-;907:5;938:6;932:13;923:22;;954:46;994:5;954:46;:::i;:::-;837:169;;;;:::o;1012:377::-;1095:6;1144:2;1132:9;1123:7;1119:23;1115:32;1112:119;;;1150:79;;:::i;:::-;1112:119;1270:1;1295:77;1364:7;1355:6;1344:9;1340:22;1295:77;:::i;:::-;1285:87;;1241:141;1012:377;;;;:::o;581:622:0:-;;;;;;;;;;;;;"
+		},
+		"deployedBytecode": {
+			"functionDebugData": {
+				"@sendBonus_86": {
+					"entryPoint": 61,
+					"id": 86,
+					"parameterSlots": 1,
+					"returnSlots": 0
+				},
+				"abi_decode_t_address_payable": {
+					"entryPoint": 275,
+					"id": null,
+					"parameterSlots": 2,
+					"returnSlots": 1
+				},
+				"abi_decode_tuple_t_address_payable": {
+					"entryPoint": 295,
+					"id": null,
+					"parameterSlots": 2,
+					"returnSlots": 1
+				},
+				"abi_encode_t_address_payable_to_t_address_payable_fromStack": {
+					"entryPoint": 338,
+					"id": null,
+					"parameterSlots": 2,
+					"returnSlots": 0
+				},
+				"abi_encode_t_rational_100_by_1_to_t_uint256_fromStack": {
+					"entryPoint": 413,
+					"id": null,
+					"parameterSlots": 2,
+					"returnSlots": 0
+				},
+				"abi_encode_tuple_t_address_payable_t_rational_100_by_1__to_t_address_payable_t_uint256__fromStack_reversed": {
+					"entryPoint": 428,
+					"id": null,
+					"parameterSlots": 3,
+					"returnSlots": 1
+				},
+				"allocate_unbounded": {
+					"entryPoint": null,
+					"id": null,
+					"parameterSlots": 0,
+					"returnSlots": 1
+				},
+				"cleanup_t_address_payable": {
+					"entryPoint": 236,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"cleanup_t_rational_100_by_1": {
+					"entryPoint": 353,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"cleanup_t_uint160": {
+					"entryPoint": 205,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"cleanup_t_uint256": {
+					"entryPoint": 362,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"convert_t_rational_100_by_1_to_t_uint256": {
+					"entryPoint": 380,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"identity": {
+					"entryPoint": 371,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 1
+				},
+				"revert_error_c1322bf8034eace5e0b5c7295db60986aa89aae5e0ea0873e4689e076861a5db": {
+					"entryPoint": null,
+					"id": null,
+					"parameterSlots": 0,
+					"returnSlots": 0
+				},
+				"revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b": {
+					"entryPoint": 201,
+					"id": null,
+					"parameterSlots": 0,
+					"returnSlots": 0
+				},
+				"validator_revert_t_address_payable": {
+					"entryPoint": 253,
+					"id": null,
+					"parameterSlots": 1,
+					"returnSlots": 0
+				}
+			},
+			"generatedSources": [
+				{
+					"ast": {
+						"nativeSrc": "0:2334:1",
+						"nodeType": "YulBlock",
+						"src": "0:2334:1",
+						"statements": [
+							{
+								"body": {
+									"nativeSrc": "47:35:1",
+									"nodeType": "YulBlock",
+									"src": "47:35:1",
+									"statements": [
+										{
+											"nativeSrc": "57:19:1",
+											"nodeType": "YulAssignment",
+											"src": "57:19:1",
+											"value": {
+												"arguments": [
+													{
+														"kind": "number",
+														"nativeSrc": "73:2:1",
+														"nodeType": "YulLiteral",
+														"src": "73:2:1",
+														"type": "",
+														"value": "64"
+													}
+												],
+												"functionName": {
+													"name": "mload",
+													"nativeSrc": "67:5:1",
+													"nodeType": "YulIdentifier",
+													"src": "67:5:1"
+												},
+												"nativeSrc": "67:9:1",
+												"nodeType": "YulFunctionCall",
+												"src": "67:9:1"
+											},
+											"variableNames": [
+												{
+													"name": "memPtr",
+													"nativeSrc": "57:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "57:6:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "allocate_unbounded",
+								"nativeSrc": "7:75:1",
+								"nodeType": "YulFunctionDefinition",
+								"returnVariables": [
+									{
+										"name": "memPtr",
+										"nativeSrc": "40:6:1",
+										"nodeType": "YulTypedName",
+										"src": "40:6:1",
+										"type": ""
+									}
+								],
+								"src": "7:75:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "177:28:1",
+									"nodeType": "YulBlock",
+									"src": "177:28:1",
+									"statements": [
+										{
+											"expression": {
+												"arguments": [
+													{
+														"kind": "number",
+														"nativeSrc": "194:1:1",
+														"nodeType": "YulLiteral",
+														"src": "194:1:1",
+														"type": "",
+														"value": "0"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "197:1:1",
+														"nodeType": "YulLiteral",
+														"src": "197:1:1",
+														"type": "",
+														"value": "0"
+													}
+												],
+												"functionName": {
+													"name": "revert",
+													"nativeSrc": "187:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "187:6:1"
+												},
+												"nativeSrc": "187:12:1",
+												"nodeType": "YulFunctionCall",
+												"src": "187:12:1"
+											},
+											"nativeSrc": "187:12:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "187:12:1"
+										}
+									]
+								},
+								"name": "revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b",
+								"nativeSrc": "88:117:1",
+								"nodeType": "YulFunctionDefinition",
+								"src": "88:117:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "300:28:1",
+									"nodeType": "YulBlock",
+									"src": "300:28:1",
+									"statements": [
+										{
+											"expression": {
+												"arguments": [
+													{
+														"kind": "number",
+														"nativeSrc": "317:1:1",
+														"nodeType": "YulLiteral",
+														"src": "317:1:1",
+														"type": "",
+														"value": "0"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "320:1:1",
+														"nodeType": "YulLiteral",
+														"src": "320:1:1",
+														"type": "",
+														"value": "0"
+													}
+												],
+												"functionName": {
+													"name": "revert",
+													"nativeSrc": "310:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "310:6:1"
+												},
+												"nativeSrc": "310:12:1",
+												"nodeType": "YulFunctionCall",
+												"src": "310:12:1"
+											},
+											"nativeSrc": "310:12:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "310:12:1"
+										}
+									]
+								},
+								"name": "revert_error_c1322bf8034eace5e0b5c7295db60986aa89aae5e0ea0873e4689e076861a5db",
+								"nativeSrc": "211:117:1",
+								"nodeType": "YulFunctionDefinition",
+								"src": "211:117:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "379:81:1",
+									"nodeType": "YulBlock",
+									"src": "379:81:1",
+									"statements": [
+										{
+											"nativeSrc": "389:65:1",
+											"nodeType": "YulAssignment",
+											"src": "389:65:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "404:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "404:5:1"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "411:42:1",
+														"nodeType": "YulLiteral",
+														"src": "411:42:1",
+														"type": "",
+														"value": "0xffffffffffffffffffffffffffffffffffffffff"
+													}
+												],
+												"functionName": {
+													"name": "and",
+													"nativeSrc": "400:3:1",
+													"nodeType": "YulIdentifier",
+													"src": "400:3:1"
+												},
+												"nativeSrc": "400:54:1",
+												"nodeType": "YulFunctionCall",
+												"src": "400:54:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "389:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "389:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_uint160",
+								"nativeSrc": "334:126:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "361:5:1",
+										"nodeType": "YulTypedName",
+										"src": "361:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "371:7:1",
+										"nodeType": "YulTypedName",
+										"src": "371:7:1",
+										"type": ""
+									}
+								],
+								"src": "334:126:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "519:51:1",
+									"nodeType": "YulBlock",
+									"src": "519:51:1",
+									"statements": [
+										{
+											"nativeSrc": "529:35:1",
+											"nodeType": "YulAssignment",
+											"src": "529:35:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "558:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "558:5:1"
+													}
+												],
+												"functionName": {
+													"name": "cleanup_t_uint160",
+													"nativeSrc": "540:17:1",
+													"nodeType": "YulIdentifier",
+													"src": "540:17:1"
+												},
+												"nativeSrc": "540:24:1",
+												"nodeType": "YulFunctionCall",
+												"src": "540:24:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "529:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "529:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_address_payable",
+								"nativeSrc": "466:104:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "501:5:1",
+										"nodeType": "YulTypedName",
+										"src": "501:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "511:7:1",
+										"nodeType": "YulTypedName",
+										"src": "511:7:1",
+										"type": ""
+									}
+								],
+								"src": "466:104:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "627:87:1",
+									"nodeType": "YulBlock",
+									"src": "627:87:1",
+									"statements": [
+										{
+											"body": {
+												"nativeSrc": "692:16:1",
+												"nodeType": "YulBlock",
+												"src": "692:16:1",
+												"statements": [
+													{
+														"expression": {
+															"arguments": [
+																{
+																	"kind": "number",
+																	"nativeSrc": "701:1:1",
+																	"nodeType": "YulLiteral",
+																	"src": "701:1:1",
+																	"type": "",
+																	"value": "0"
+																},
+																{
+																	"kind": "number",
+																	"nativeSrc": "704:1:1",
+																	"nodeType": "YulLiteral",
+																	"src": "704:1:1",
+																	"type": "",
+																	"value": "0"
+																}
+															],
+															"functionName": {
+																"name": "revert",
+																"nativeSrc": "694:6:1",
+																"nodeType": "YulIdentifier",
+																"src": "694:6:1"
+															},
+															"nativeSrc": "694:12:1",
+															"nodeType": "YulFunctionCall",
+															"src": "694:12:1"
+														},
+														"nativeSrc": "694:12:1",
+														"nodeType": "YulExpressionStatement",
+														"src": "694:12:1"
+													}
+												]
+											},
+											"condition": {
+												"arguments": [
+													{
+														"arguments": [
+															{
+																"name": "value",
+																"nativeSrc": "650:5:1",
+																"nodeType": "YulIdentifier",
+																"src": "650:5:1"
+															},
+															{
+																"arguments": [
+																	{
+																		"name": "value",
+																		"nativeSrc": "683:5:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "683:5:1"
+																	}
+																],
+																"functionName": {
+																	"name": "cleanup_t_address_payable",
+																	"nativeSrc": "657:25:1",
+																	"nodeType": "YulIdentifier",
+																	"src": "657:25:1"
+																},
+																"nativeSrc": "657:32:1",
+																"nodeType": "YulFunctionCall",
+																"src": "657:32:1"
+															}
+														],
+														"functionName": {
+															"name": "eq",
+															"nativeSrc": "647:2:1",
+															"nodeType": "YulIdentifier",
+															"src": "647:2:1"
+														},
+														"nativeSrc": "647:43:1",
+														"nodeType": "YulFunctionCall",
+														"src": "647:43:1"
+													}
+												],
+												"functionName": {
+													"name": "iszero",
+													"nativeSrc": "640:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "640:6:1"
+												},
+												"nativeSrc": "640:51:1",
+												"nodeType": "YulFunctionCall",
+												"src": "640:51:1"
+											},
+											"nativeSrc": "637:71:1",
+											"nodeType": "YulIf",
+											"src": "637:71:1"
+										}
+									]
+								},
+								"name": "validator_revert_t_address_payable",
+								"nativeSrc": "576:138:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "620:5:1",
+										"nodeType": "YulTypedName",
+										"src": "620:5:1",
+										"type": ""
+									}
+								],
+								"src": "576:138:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "780:95:1",
+									"nodeType": "YulBlock",
+									"src": "780:95:1",
+									"statements": [
+										{
+											"nativeSrc": "790:29:1",
+											"nodeType": "YulAssignment",
+											"src": "790:29:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "offset",
+														"nativeSrc": "812:6:1",
+														"nodeType": "YulIdentifier",
+														"src": "812:6:1"
+													}
+												],
+												"functionName": {
+													"name": "calldataload",
+													"nativeSrc": "799:12:1",
+													"nodeType": "YulIdentifier",
+													"src": "799:12:1"
+												},
+												"nativeSrc": "799:20:1",
+												"nodeType": "YulFunctionCall",
+												"src": "799:20:1"
+											},
+											"variableNames": [
+												{
+													"name": "value",
+													"nativeSrc": "790:5:1",
+													"nodeType": "YulIdentifier",
+													"src": "790:5:1"
+												}
+											]
+										},
+										{
+											"expression": {
+												"arguments": [
+													{
+														"name": "value",
+														"nativeSrc": "863:5:1",
+														"nodeType": "YulIdentifier",
+														"src": "863:5:1"
+													}
+												],
+												"functionName": {
+													"name": "validator_revert_t_address_payable",
+													"nativeSrc": "828:34:1",
+													"nodeType": "YulIdentifier",
+													"src": "828:34:1"
+												},
+												"nativeSrc": "828:41:1",
+												"nodeType": "YulFunctionCall",
+												"src": "828:41:1"
+											},
+											"nativeSrc": "828:41:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "828:41:1"
+										}
+									]
+								},
+								"name": "abi_decode_t_address_payable",
+								"nativeSrc": "720:155:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "offset",
+										"nativeSrc": "758:6:1",
+										"nodeType": "YulTypedName",
+										"src": "758:6:1",
+										"type": ""
+									},
+									{
+										"name": "end",
+										"nativeSrc": "766:3:1",
+										"nodeType": "YulTypedName",
+										"src": "766:3:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "value",
+										"nativeSrc": "774:5:1",
+										"nodeType": "YulTypedName",
+										"src": "774:5:1",
+										"type": ""
+									}
+								],
+								"src": "720:155:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "955:271:1",
+									"nodeType": "YulBlock",
+									"src": "955:271:1",
+									"statements": [
+										{
+											"body": {
+												"nativeSrc": "1001:83:1",
+												"nodeType": "YulBlock",
+												"src": "1001:83:1",
+												"statements": [
+													{
+														"expression": {
+															"arguments": [],
+															"functionName": {
+																"name": "revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b",
+																"nativeSrc": "1003:77:1",
+																"nodeType": "YulIdentifier",
+																"src": "1003:77:1"
+															},
+															"nativeSrc": "1003:79:1",
+															"nodeType": "YulFunctionCall",
+															"src": "1003:79:1"
+														},
+														"nativeSrc": "1003:79:1",
+														"nodeType": "YulExpressionStatement",
+														"src": "1003:79:1"
+													}
+												]
+											},
+											"condition": {
+												"arguments": [
+													{
+														"arguments": [
+															{
+																"name": "dataEnd",
+																"nativeSrc": "976:7:1",
+																"nodeType": "YulIdentifier",
+																"src": "976:7:1"
+															},
+															{
+																"name": "headStart",
+																"nativeSrc": "985:9:1",
+																"nodeType": "YulIdentifier",
+																"src": "985:9:1"
+															}
+														],
+														"functionName": {
+															"name": "sub",
+															"nativeSrc": "972:3:1",
+															"nodeType": "YulIdentifier",
+															"src": "972:3:1"
+														},
+														"nativeSrc": "972:23:1",
+														"nodeType": "YulFunctionCall",
+														"src": "972:23:1"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "997:2:1",
+														"nodeType": "YulLiteral",
+														"src": "997:2:1",
+														"type": "",
+														"value": "32"
+													}
+												],
+												"functionName": {
+													"name": "slt",
+													"nativeSrc": "968:3:1",
+													"nodeType": "YulIdentifier",
+													"src": "968:3:1"
+												},
+												"nativeSrc": "968:32:1",
+												"nodeType": "YulFunctionCall",
+												"src": "968:32:1"
+											},
+											"nativeSrc": "965:119:1",
+											"nodeType": "YulIf",
+											"src": "965:119:1"
+										},
+										{
+											"nativeSrc": "1094:125:1",
+											"nodeType": "YulBlock",
+											"src": "1094:125:1",
+											"statements": [
+												{
+													"nativeSrc": "1109:15:1",
+													"nodeType": "YulVariableDeclaration",
+													"src": "1109:15:1",
+													"value": {
+														"kind": "number",
+														"nativeSrc": "1123:1:1",
+														"nodeType": "YulLiteral",
+														"src": "1123:1:1",
+														"type": "",
+														"value": "0"
+													},
+													"variables": [
+														{
+															"name": "offset",
+															"nativeSrc": "1113:6:1",
+															"nodeType": "YulTypedName",
+															"src": "1113:6:1",
+															"type": ""
+														}
+													]
+												},
+												{
+													"nativeSrc": "1138:71:1",
+													"nodeType": "YulAssignment",
+													"src": "1138:71:1",
+													"value": {
+														"arguments": [
+															{
+																"arguments": [
+																	{
+																		"name": "headStart",
+																		"nativeSrc": "1181:9:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "1181:9:1"
+																	},
+																	{
+																		"name": "offset",
+																		"nativeSrc": "1192:6:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "1192:6:1"
+																	}
+																],
+																"functionName": {
+																	"name": "add",
+																	"nativeSrc": "1177:3:1",
+																	"nodeType": "YulIdentifier",
+																	"src": "1177:3:1"
+																},
+																"nativeSrc": "1177:22:1",
+																"nodeType": "YulFunctionCall",
+																"src": "1177:22:1"
+															},
+															{
+																"name": "dataEnd",
+																"nativeSrc": "1201:7:1",
+																"nodeType": "YulIdentifier",
+																"src": "1201:7:1"
+															}
+														],
+														"functionName": {
+															"name": "abi_decode_t_address_payable",
+															"nativeSrc": "1148:28:1",
+															"nodeType": "YulIdentifier",
+															"src": "1148:28:1"
+														},
+														"nativeSrc": "1148:61:1",
+														"nodeType": "YulFunctionCall",
+														"src": "1148:61:1"
+													},
+													"variableNames": [
+														{
+															"name": "value0",
+															"nativeSrc": "1138:6:1",
+															"nodeType": "YulIdentifier",
+															"src": "1138:6:1"
+														}
+													]
+												}
+											]
+										}
+									]
+								},
+								"name": "abi_decode_tuple_t_address_payable",
+								"nativeSrc": "881:345:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "headStart",
+										"nativeSrc": "925:9:1",
+										"nodeType": "YulTypedName",
+										"src": "925:9:1",
+										"type": ""
+									},
+									{
+										"name": "dataEnd",
+										"nativeSrc": "936:7:1",
+										"nodeType": "YulTypedName",
+										"src": "936:7:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "value0",
+										"nativeSrc": "948:6:1",
+										"nodeType": "YulTypedName",
+										"src": "948:6:1",
+										"type": ""
+									}
+								],
+								"src": "881:345:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1313:61:1",
+									"nodeType": "YulBlock",
+									"src": "1313:61:1",
+									"statements": [
+										{
+											"expression": {
+												"arguments": [
+													{
+														"name": "pos",
+														"nativeSrc": "1330:3:1",
+														"nodeType": "YulIdentifier",
+														"src": "1330:3:1"
+													},
+													{
+														"arguments": [
+															{
+																"name": "value",
+																"nativeSrc": "1361:5:1",
+																"nodeType": "YulIdentifier",
+																"src": "1361:5:1"
+															}
+														],
+														"functionName": {
+															"name": "cleanup_t_address_payable",
+															"nativeSrc": "1335:25:1",
+															"nodeType": "YulIdentifier",
+															"src": "1335:25:1"
+														},
+														"nativeSrc": "1335:32:1",
+														"nodeType": "YulFunctionCall",
+														"src": "1335:32:1"
+													}
+												],
+												"functionName": {
+													"name": "mstore",
+													"nativeSrc": "1323:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "1323:6:1"
+												},
+												"nativeSrc": "1323:45:1",
+												"nodeType": "YulFunctionCall",
+												"src": "1323:45:1"
+											},
+											"nativeSrc": "1323:45:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "1323:45:1"
+										}
+									]
+								},
+								"name": "abi_encode_t_address_payable_to_t_address_payable_fromStack",
+								"nativeSrc": "1232:142:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "1301:5:1",
+										"nodeType": "YulTypedName",
+										"src": "1301:5:1",
+										"type": ""
+									},
+									{
+										"name": "pos",
+										"nativeSrc": "1308:3:1",
+										"nodeType": "YulTypedName",
+										"src": "1308:3:1",
+										"type": ""
+									}
+								],
+								"src": "1232:142:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1435:32:1",
+									"nodeType": "YulBlock",
+									"src": "1435:32:1",
+									"statements": [
+										{
+											"nativeSrc": "1445:16:1",
+											"nodeType": "YulAssignment",
+											"src": "1445:16:1",
+											"value": {
+												"name": "value",
+												"nativeSrc": "1456:5:1",
+												"nodeType": "YulIdentifier",
+												"src": "1456:5:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "1445:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "1445:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_rational_100_by_1",
+								"nativeSrc": "1380:87:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "1417:5:1",
+										"nodeType": "YulTypedName",
+										"src": "1417:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "1427:7:1",
+										"nodeType": "YulTypedName",
+										"src": "1427:7:1",
+										"type": ""
+									}
+								],
+								"src": "1380:87:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1518:32:1",
+									"nodeType": "YulBlock",
+									"src": "1518:32:1",
+									"statements": [
+										{
+											"nativeSrc": "1528:16:1",
+											"nodeType": "YulAssignment",
+											"src": "1528:16:1",
+											"value": {
+												"name": "value",
+												"nativeSrc": "1539:5:1",
+												"nodeType": "YulIdentifier",
+												"src": "1539:5:1"
+											},
+											"variableNames": [
+												{
+													"name": "cleaned",
+													"nativeSrc": "1528:7:1",
+													"nodeType": "YulIdentifier",
+													"src": "1528:7:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "cleanup_t_uint256",
+								"nativeSrc": "1473:77:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "1500:5:1",
+										"nodeType": "YulTypedName",
+										"src": "1500:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "cleaned",
+										"nativeSrc": "1510:7:1",
+										"nodeType": "YulTypedName",
+										"src": "1510:7:1",
+										"type": ""
+									}
+								],
+								"src": "1473:77:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1588:28:1",
+									"nodeType": "YulBlock",
+									"src": "1588:28:1",
+									"statements": [
+										{
+											"nativeSrc": "1598:12:1",
+											"nodeType": "YulAssignment",
+											"src": "1598:12:1",
+											"value": {
+												"name": "value",
+												"nativeSrc": "1605:5:1",
+												"nodeType": "YulIdentifier",
+												"src": "1605:5:1"
+											},
+											"variableNames": [
+												{
+													"name": "ret",
+													"nativeSrc": "1598:3:1",
+													"nodeType": "YulIdentifier",
+													"src": "1598:3:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "identity",
+								"nativeSrc": "1556:60:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "1574:5:1",
+										"nodeType": "YulTypedName",
+										"src": "1574:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "ret",
+										"nativeSrc": "1584:3:1",
+										"nodeType": "YulTypedName",
+										"src": "1584:3:1",
+										"type": ""
+									}
+								],
+								"src": "1556:60:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1692:92:1",
+									"nodeType": "YulBlock",
+									"src": "1692:92:1",
+									"statements": [
+										{
+											"nativeSrc": "1702:76:1",
+											"nodeType": "YulAssignment",
+											"src": "1702:76:1",
+											"value": {
+												"arguments": [
+													{
+														"arguments": [
+															{
+																"arguments": [
+																	{
+																		"name": "value",
+																		"nativeSrc": "1770:5:1",
+																		"nodeType": "YulIdentifier",
+																		"src": "1770:5:1"
+																	}
+																],
+																"functionName": {
+																	"name": "cleanup_t_rational_100_by_1",
+																	"nativeSrc": "1742:27:1",
+																	"nodeType": "YulIdentifier",
+																	"src": "1742:27:1"
+																},
+																"nativeSrc": "1742:34:1",
+																"nodeType": "YulFunctionCall",
+																"src": "1742:34:1"
+															}
+														],
+														"functionName": {
+															"name": "identity",
+															"nativeSrc": "1733:8:1",
+															"nodeType": "YulIdentifier",
+															"src": "1733:8:1"
+														},
+														"nativeSrc": "1733:44:1",
+														"nodeType": "YulFunctionCall",
+														"src": "1733:44:1"
+													}
+												],
+												"functionName": {
+													"name": "cleanup_t_uint256",
+													"nativeSrc": "1715:17:1",
+													"nodeType": "YulIdentifier",
+													"src": "1715:17:1"
+												},
+												"nativeSrc": "1715:63:1",
+												"nodeType": "YulFunctionCall",
+												"src": "1715:63:1"
+											},
+											"variableNames": [
+												{
+													"name": "converted",
+													"nativeSrc": "1702:9:1",
+													"nodeType": "YulIdentifier",
+													"src": "1702:9:1"
+												}
+											]
+										}
+									]
+								},
+								"name": "convert_t_rational_100_by_1_to_t_uint256",
+								"nativeSrc": "1622:162:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "1672:5:1",
+										"nodeType": "YulTypedName",
+										"src": "1672:5:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "converted",
+										"nativeSrc": "1682:9:1",
+										"nodeType": "YulTypedName",
+										"src": "1682:9:1",
+										"type": ""
+									}
+								],
+								"src": "1622:162:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "1865:76:1",
+									"nodeType": "YulBlock",
+									"src": "1865:76:1",
+									"statements": [
+										{
+											"expression": {
+												"arguments": [
+													{
+														"name": "pos",
+														"nativeSrc": "1882:3:1",
+														"nodeType": "YulIdentifier",
+														"src": "1882:3:1"
+													},
+													{
+														"arguments": [
+															{
+																"name": "value",
+																"nativeSrc": "1928:5:1",
+																"nodeType": "YulIdentifier",
+																"src": "1928:5:1"
+															}
+														],
+														"functionName": {
+															"name": "convert_t_rational_100_by_1_to_t_uint256",
+															"nativeSrc": "1887:40:1",
+															"nodeType": "YulIdentifier",
+															"src": "1887:40:1"
+														},
+														"nativeSrc": "1887:47:1",
+														"nodeType": "YulFunctionCall",
+														"src": "1887:47:1"
+													}
+												],
+												"functionName": {
+													"name": "mstore",
+													"nativeSrc": "1875:6:1",
+													"nodeType": "YulIdentifier",
+													"src": "1875:6:1"
+												},
+												"nativeSrc": "1875:60:1",
+												"nodeType": "YulFunctionCall",
+												"src": "1875:60:1"
+											},
+											"nativeSrc": "1875:60:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "1875:60:1"
+										}
+									]
+								},
+								"name": "abi_encode_t_rational_100_by_1_to_t_uint256_fromStack",
+								"nativeSrc": "1790:151:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "value",
+										"nativeSrc": "1853:5:1",
+										"nodeType": "YulTypedName",
+										"src": "1853:5:1",
+										"type": ""
+									},
+									{
+										"name": "pos",
+										"nativeSrc": "1860:3:1",
+										"nodeType": "YulTypedName",
+										"src": "1860:3:1",
+										"type": ""
+									}
+								],
+								"src": "1790:151:1"
+							},
+							{
+								"body": {
+									"nativeSrc": "2099:232:1",
+									"nodeType": "YulBlock",
+									"src": "2099:232:1",
+									"statements": [
+										{
+											"nativeSrc": "2109:26:1",
+											"nodeType": "YulAssignment",
+											"src": "2109:26:1",
+											"value": {
+												"arguments": [
+													{
+														"name": "headStart",
+														"nativeSrc": "2121:9:1",
+														"nodeType": "YulIdentifier",
+														"src": "2121:9:1"
+													},
+													{
+														"kind": "number",
+														"nativeSrc": "2132:2:1",
+														"nodeType": "YulLiteral",
+														"src": "2132:2:1",
+														"type": "",
+														"value": "64"
+													}
+												],
+												"functionName": {
+													"name": "add",
+													"nativeSrc": "2117:3:1",
+													"nodeType": "YulIdentifier",
+													"src": "2117:3:1"
+												},
+												"nativeSrc": "2117:18:1",
+												"nodeType": "YulFunctionCall",
+												"src": "2117:18:1"
+											},
+											"variableNames": [
+												{
+													"name": "tail",
+													"nativeSrc": "2109:4:1",
+													"nodeType": "YulIdentifier",
+													"src": "2109:4:1"
+												}
+											]
+										},
+										{
+											"expression": {
+												"arguments": [
+													{
+														"name": "value0",
+														"nativeSrc": "2205:6:1",
+														"nodeType": "YulIdentifier",
+														"src": "2205:6:1"
+													},
+													{
+														"arguments": [
+															{
+																"name": "headStart",
+																"nativeSrc": "2218:9:1",
+																"nodeType": "YulIdentifier",
+																"src": "2218:9:1"
+															},
+															{
+																"kind": "number",
+																"nativeSrc": "2229:1:1",
+																"nodeType": "YulLiteral",
+																"src": "2229:1:1",
+																"type": "",
+																"value": "0"
+															}
+														],
+														"functionName": {
+															"name": "add",
+															"nativeSrc": "2214:3:1",
+															"nodeType": "YulIdentifier",
+															"src": "2214:3:1"
+														},
+														"nativeSrc": "2214:17:1",
+														"nodeType": "YulFunctionCall",
+														"src": "2214:17:1"
+													}
+												],
+												"functionName": {
+													"name": "abi_encode_t_address_payable_to_t_address_payable_fromStack",
+													"nativeSrc": "2145:59:1",
+													"nodeType": "YulIdentifier",
+													"src": "2145:59:1"
+												},
+												"nativeSrc": "2145:87:1",
+												"nodeType": "YulFunctionCall",
+												"src": "2145:87:1"
+											},
+											"nativeSrc": "2145:87:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "2145:87:1"
+										},
+										{
+											"expression": {
+												"arguments": [
+													{
+														"name": "value1",
+														"nativeSrc": "2296:6:1",
+														"nodeType": "YulIdentifier",
+														"src": "2296:6:1"
+													},
+													{
+														"arguments": [
+															{
+																"name": "headStart",
+																"nativeSrc": "2309:9:1",
+																"nodeType": "YulIdentifier",
+																"src": "2309:9:1"
+															},
+															{
+																"kind": "number",
+																"nativeSrc": "2320:2:1",
+																"nodeType": "YulLiteral",
+																"src": "2320:2:1",
+																"type": "",
+																"value": "32"
+															}
+														],
+														"functionName": {
+															"name": "add",
+															"nativeSrc": "2305:3:1",
+															"nodeType": "YulIdentifier",
+															"src": "2305:3:1"
+														},
+														"nativeSrc": "2305:18:1",
+														"nodeType": "YulFunctionCall",
+														"src": "2305:18:1"
+													}
+												],
+												"functionName": {
+													"name": "abi_encode_t_rational_100_by_1_to_t_uint256_fromStack",
+													"nativeSrc": "2242:53:1",
+													"nodeType": "YulIdentifier",
+													"src": "2242:53:1"
+												},
+												"nativeSrc": "2242:82:1",
+												"nodeType": "YulFunctionCall",
+												"src": "2242:82:1"
+											},
+											"nativeSrc": "2242:82:1",
+											"nodeType": "YulExpressionStatement",
+											"src": "2242:82:1"
+										}
+									]
+								},
+								"name": "abi_encode_tuple_t_address_payable_t_rational_100_by_1__to_t_address_payable_t_uint256__fromStack_reversed",
+								"nativeSrc": "1947:384:1",
+								"nodeType": "YulFunctionDefinition",
+								"parameters": [
+									{
+										"name": "headStart",
+										"nativeSrc": "2063:9:1",
+										"nodeType": "YulTypedName",
+										"src": "2063:9:1",
+										"type": ""
+									},
+									{
+										"name": "value1",
+										"nativeSrc": "2075:6:1",
+										"nodeType": "YulTypedName",
+										"src": "2075:6:1",
+										"type": ""
+									},
+									{
+										"name": "value0",
+										"nativeSrc": "2083:6:1",
+										"nodeType": "YulTypedName",
+										"src": "2083:6:1",
+										"type": ""
+									}
+								],
+								"returnVariables": [
+									{
+										"name": "tail",
+										"nativeSrc": "2094:4:1",
+										"nodeType": "YulTypedName",
+										"src": "2094:4:1",
+										"type": ""
+									}
+								],
+								"src": "1947:384:1"
+							}
+						]
+					},
+					"contents": "{\n\n    function allocate_unbounded() -> memPtr {\n        memPtr := mload(64)\n    }\n\n    function revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b() {\n        revert(0, 0)\n    }\n\n    function revert_error_c1322bf8034eace5e0b5c7295db60986aa89aae5e0ea0873e4689e076861a5db() {\n        revert(0, 0)\n    }\n\n    function cleanup_t_uint160(value) -> cleaned {\n        cleaned := and(value, 0xffffffffffffffffffffffffffffffffffffffff)\n    }\n\n    function cleanup_t_address_payable(value) -> cleaned {\n        cleaned := cleanup_t_uint160(value)\n    }\n\n    function validator_revert_t_address_payable(value) {\n        if iszero(eq(value, cleanup_t_address_payable(value))) { revert(0, 0) }\n    }\n\n    function abi_decode_t_address_payable(offset, end) -> value {\n        value := calldataload(offset)\n        validator_revert_t_address_payable(value)\n    }\n\n    function abi_decode_tuple_t_address_payable(headStart, dataEnd) -> value0 {\n        if slt(sub(dataEnd, headStart), 32) { revert_error_dbdddcbe895c83990c08b3492a0e83918d802a52331272ac6fdb6a7c4aea3b1b() }\n\n        {\n\n            let offset := 0\n\n            value0 := abi_decode_t_address_payable(add(headStart, offset), dataEnd)\n        }\n\n    }\n\n    function abi_encode_t_address_payable_to_t_address_payable_fromStack(value, pos) {\n        mstore(pos, cleanup_t_address_payable(value))\n    }\n\n    function cleanup_t_rational_100_by_1(value) -> cleaned {\n        cleaned := value\n    }\n\n    function cleanup_t_uint256(value) -> cleaned {\n        cleaned := value\n    }\n\n    function identity(value) -> ret {\n        ret := value\n    }\n\n    function convert_t_rational_100_by_1_to_t_uint256(value) -> converted {\n        converted := cleanup_t_uint256(identity(cleanup_t_rational_100_by_1(value)))\n    }\n\n    function abi_encode_t_rational_100_by_1_to_t_uint256_fromStack(value, pos) {\n        mstore(pos, convert_t_rational_100_by_1_to_t_uint256(value))\n    }\n\n    function abi_encode_tuple_t_address_payable_t_rational_100_by_1__to_t_address_payable_t_uint256__fromStack_reversed(headStart , value1, value0) -> tail {\n        tail := add(headStart, 64)\n\n        abi_encode_t_address_payable_to_t_address_payable_fromStack(value0,  add(headStart, 0))\n\n        abi_encode_t_rational_100_by_1_to_t_uint256_fromStack(value1,  add(headStart, 32))\n\n    }\n\n}\n",
+					"id": 1,
+					"language": "Yul",
+					"name": "#utility.yul"
+				}
+			],
+			"immutableReferences": {
+				"62": [
+					{
+						"length": 32,
+						"start": 63
+					}
+				]
+			},
+			"linkReferences": {},
+			"object": "60806040526004361061001d575f3560e01c8063b62b991314610021575b5f5ffd5b61003b60048036038101906100369190610127565b61003d565b005b7f000000000000000000000000000000000000000000000000000000000000000073ffffffffffffffffffffffffffffffffffffffff1663a9059cbb8260646040518363ffffffff1660e01b81526004016100999291906101ac565b5f604051808303815f87803b1580156100b0575f5ffd5b505af11580156100c2573d5f5f3e3d5ffd5b5050505050565b5f5ffd5b5f73ffffffffffffffffffffffffffffffffffffffff82169050919050565b5f6100f6826100cd565b9050919050565b610106816100ec565b8114610110575f5ffd5b50565b5f81359050610121816100fd565b92915050565b5f6020828403121561013c5761013b6100c9565b5b5f61014984828501610113565b91505092915050565b61015b816100ec565b82525050565b5f819050919050565b5f819050919050565b5f819050919050565b5f61019661019161018c84610161565b610173565b61016a565b9050919050565b6101a68161017c565b82525050565b5f6040820190506101bf5f830185610152565b6101cc602083018461019d565b939250505056fea2646970667358221220e909bdd23f60cccc0d7646eab8fa1c4cf3e06b45966ddb29683a4a32e51869d264736f6c634300081e0033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE PUSH1 0x4 CALLDATASIZE LT PUSH2 0x1D JUMPI PUSH0 CALLDATALOAD PUSH1 0xE0 SHR DUP1 PUSH4 0xB62B9913 EQ PUSH2 0x21 JUMPI JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH2 0x3B PUSH1 0x4 DUP1 CALLDATASIZE SUB DUP2 ADD SWAP1 PUSH2 0x36 SWAP2 SWAP1 PUSH2 0x127 JUMP JUMPDEST PUSH2 0x3D JUMP JUMPDEST STOP JUMPDEST PUSH32 0x0 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF AND PUSH4 0xA9059CBB DUP3 PUSH1 0x64 PUSH1 0x40 MLOAD DUP4 PUSH4 0xFFFFFFFF AND PUSH1 0xE0 SHL DUP2 MSTORE PUSH1 0x4 ADD PUSH2 0x99 SWAP3 SWAP2 SWAP1 PUSH2 0x1AC JUMP JUMPDEST PUSH0 PUSH1 0x40 MLOAD DUP1 DUP4 SUB DUP2 PUSH0 DUP8 DUP1 EXTCODESIZE ISZERO DUP1 ISZERO PUSH2 0xB0 JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP GAS CALL ISZERO DUP1 ISZERO PUSH2 0xC2 JUMPI RETURNDATASIZE PUSH0 PUSH0 RETURNDATACOPY RETURNDATASIZE PUSH0 REVERT JUMPDEST POP POP POP POP POP JUMP JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH0 PUSH20 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF DUP3 AND SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 PUSH2 0xF6 DUP3 PUSH2 0xCD JUMP JUMPDEST SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH2 0x106 DUP2 PUSH2 0xEC JUMP JUMPDEST DUP2 EQ PUSH2 0x110 JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP JUMP JUMPDEST PUSH0 DUP2 CALLDATALOAD SWAP1 POP PUSH2 0x121 DUP2 PUSH2 0xFD JUMP JUMPDEST SWAP3 SWAP2 POP POP JUMP JUMPDEST PUSH0 PUSH1 0x20 DUP3 DUP5 SUB SLT ISZERO PUSH2 0x13C JUMPI PUSH2 0x13B PUSH2 0xC9 JUMP JUMPDEST JUMPDEST PUSH0 PUSH2 0x149 DUP5 DUP3 DUP6 ADD PUSH2 0x113 JUMP JUMPDEST SWAP2 POP POP SWAP3 SWAP2 POP POP JUMP JUMPDEST PUSH2 0x15B DUP2 PUSH2 0xEC JUMP JUMPDEST DUP3 MSTORE POP POP JUMP JUMPDEST PUSH0 DUP2 SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 DUP2 SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 DUP2 SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH0 PUSH2 0x196 PUSH2 0x191 PUSH2 0x18C DUP5 PUSH2 0x161 JUMP JUMPDEST PUSH2 0x173 JUMP JUMPDEST PUSH2 0x16A JUMP JUMPDEST SWAP1 POP SWAP2 SWAP1 POP JUMP JUMPDEST PUSH2 0x1A6 DUP2 PUSH2 0x17C JUMP JUMPDEST DUP3 MSTORE POP POP JUMP JUMPDEST PUSH0 PUSH1 0x40 DUP3 ADD SWAP1 POP PUSH2 0x1BF PUSH0 DUP4 ADD DUP6 PUSH2 0x152 JUMP JUMPDEST PUSH2 0x1CC PUSH1 0x20 DUP4 ADD DUP5 PUSH2 0x19D JUMP JUMPDEST SWAP4 SWAP3 POP POP POP JUMP INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 0xE9 MULMOD 0xBD 0xD2 EXTCODEHASH PUSH1 0xCC 0xCC 0xD PUSH23 0x46EAB8FA1C4CF3E06B45966DDB29683A4A32E51869D264 PUSH20 0x6F6C634300081E00330000000000000000000000 ",
+			"sourceMap": "581:622:0:-:0;;;;;;;;;;;;;;;;;;;;;994:206;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;1124:5;:14;;;1139:3;1144;1124:24;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;994:206;:::o;88:117:1:-;197:1;194;187:12;334:126;371:7;411:42;404:5;400:54;389:65;;334:126;;;:::o;466:104::-;511:7;540:24;558:5;540:24;:::i;:::-;529:35;;466:104;;;:::o;576:138::-;657:32;683:5;657:32;:::i;:::-;650:5;647:43;637:71;;704:1;701;694:12;637:71;576:138;:::o;720:155::-;774:5;812:6;799:20;790:29;;828:41;863:5;828:41;:::i;:::-;720:155;;;;:::o;881:345::-;948:6;997:2;985:9;976:7;972:23;968:32;965:119;;;1003:79;;:::i;:::-;965:119;1123:1;1148:61;1201:7;1192:6;1181:9;1177:22;1148:61;:::i;:::-;1138:71;;1094:125;881:345;;;;:::o;1232:142::-;1335:32;1361:5;1335:32;:::i;:::-;1330:3;1323:45;1232:142;;:::o;1380:87::-;1427:7;1456:5;1445:16;;1380:87;;;:::o;1473:77::-;1510:7;1539:5;1528:16;;1473:77;;;:::o;1556:60::-;1584:3;1605:5;1598:12;;1556:60;;;:::o;1622:162::-;1682:9;1715:63;1733:44;1742:34;1770:5;1742:34;:::i;:::-;1733:44;:::i;:::-;1715:63;:::i;:::-;1702:76;;1622:162;;;:::o;1790:151::-;1887:47;1928:5;1887:47;:::i;:::-;1882:3;1875:60;1790:151;;:::o;1947:384::-;2094:4;2132:2;2121:9;2117:18;2109:26;;2145:87;2229:1;2218:9;2214:17;2205:6;2145:87;:::i;:::-;2242:82;2320:2;2309:9;2305:18;2296:6;2242:82;:::i;:::-;1947:384;;;;;:::o"
+		},
+		"gasEstimates": {
+			"creation": {
+				"codeDepositCost": "104200",
+				"executionCost": "infinite",
+				"totalCost": "infinite"
+			},
+			"external": {
+				"sendBonus(address)": "infinite"
+			}
+		},
+		"methodIdentifiers": {
+			"sendBonus(address)": "b62b9913"
+		}
+	},
+	"abi": [
+		{
+			"inputs": [
+				{
+					"internalType": "contract MyToken",
+					"name": "_myToken",
+					"type": "address"
+				}
+			],
+			"stateMutability": "nonpayable",
+			"type": "constructor"
+		},
+		{
+			"inputs": [
+				{
+					"internalType": "address payable",
+					"name": "_to",
+					"type": "address"
+				}
+			],
+			"name": "sendBonus",
+			"outputs": [],
+			"stateMutability": "payable",
+			"type": "function"
+		}
+	]
+}

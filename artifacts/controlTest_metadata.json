@@ -1,0 +1,77 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "testFor",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testWhile",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"1_varScopeAndControl/controlTest.sol": "controlTest"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"1_varScopeAndControl/controlTest.sol": {
+			"keccak256": "0xf5158712733aa0b5e09f396e9208c92c55f10f411d1a2f761e9bf1b65a66b680",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://6a4c5112109e27385c64374b6d91ed96ec5bcfb33bca177a4be59dc3a9380bc5",
+				"dweb:/ipfs/QmRACpUpRaAZvuZcc2TfBzWdUP7dBkqA2CsDmyV9e3i6FW"
+			]
+		}
+	},
+	"version": 1
+}

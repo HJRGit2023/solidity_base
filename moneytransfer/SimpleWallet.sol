@@ -6,7 +6,7 @@ contract SimpleWallet {
     
     mapping(address => uint256) public balances;
     // 存款函数 // 确保余额正确更新 
-    function deposit() public payable {
+    function deposit() external payable {
         // msg.sender 当前合约调用者的地址,如果在构造函数中，则是部署者的地址
         balances[msg.sender] += msg.value; 
     }
@@ -20,6 +20,18 @@ contract SimpleWallet {
 
     function checkBalance() public view returns (uint256) {
         return balances[msg.sender]; // 查询余额
+    }
+
+    // 回退函数fallback，需要receive函数，无Calldata触发receive函数，有Calldata触发fallback，
+    receive() external payable {
+        // 引用存款逻辑  内部函数
+        balances[msg.sender] += msg.value;
+    }
+    // 这里fallback和receive引用相同的逻辑_deposit()
+    // fallback(bytes calldata input) external payable returns (bytes memory output) {
+    fallback() external payable {
+        // 引用存款逻辑 内部函数
+        balances[msg.sender] += msg.value;
     }
 
 }

@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "funcCallExternalPublic",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"1_varScopeAndControl/ScopeExample.sol": "Caller"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"1_varScopeAndControl/ScopeExample.sol": {
+			"keccak256": "0x77ee73dab24b3185fa0453ae6f432ccae15b1ce4fc5b380f37a2f3b84362c215",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://5242d80c6c39c5526844595747af6e78c8030dea3e7d695ff52bfbf8f9f79ca8",
+				"dweb:/ipfs/QmY1ozCUsNEcTQowqD5288PmT9GjQeyDBcVyQXEjX84wcU"
+			]
+		}
+	},
+	"version": 1
+}

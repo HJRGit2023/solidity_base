@@ -1,0 +1,191 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "contract ERC20Example",
+						"name": "_erc20Token",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "token",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "from",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					}
+				],
+				"name": "TokensReceived",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "token",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "to",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					}
+				],
+				"name": "TokensTransferred",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "tokenAddress",
+						"type": "address"
+					}
+				],
+				"name": "getTokenBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "tokenAddress",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "to",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					}
+				],
+				"name": "transferTokens",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "withdrawEth",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"constructor": {
+					"details": "构造函数，设置钱包所有者"
+				},
+				"getTokenBalance(address)": {
+					"details": "接收 ERC20 代币。 注意：这不是一个标准的 `receive` 函数，因为 ERC20 转账是通过调用 `transfer` 函数触发的。 任何 ERC20 代币转账到这个合约地址，余额都会自动更新，我们这里只是提供一个查询余额的方法。"
+				},
+				"transferTokens(address,address,uint256)": {
+					"details": "从钱包中转出 ERC20 代币。 注意：在调用此函数之前，合约所有者必须先调用 ERC20 代币的 `approve` 函数， 授权这个钱包合约地址花费其代币。",
+					"params": {
+						"to": "接收代币的地址",
+						"tokenAddress": "ERC20 代币合约地址",
+						"value": "转移的代币数量"
+					}
+				},
+				"withdrawEth()": {
+					"details": "允许合约所有者提款（提取钱包中的 ETH，与 ERC20 无关，但很实用）"
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"2_2_interface/ERC20Example.sol": "ERC20Wallet"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"2_2_interface/ERC20Example.sol": {
+			"keccak256": "0x18a1523322dbd8a5ce55bf104cd007bb18029408924e6f1c5c4303dff4894f88",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://05d5d22bbdf37705ea11ba290b176b735e7eed4481c95bdb7a53b2fa32be4121",
+				"dweb:/ipfs/QmWUUKZBetYjZiJ2bKXsgvGQFAbjaiy22PGiBDrLMzHXUD"
+			]
+		}
+	},
+	"version": 1
+}
